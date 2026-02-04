@@ -1,0 +1,7 @@
+{
+  "name": "Linguist Live",
+  "description": "A real-time AI-powered speech-to-text and translation engine supporting English, Hindi, and Bengali with low-latency updates.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
